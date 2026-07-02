@@ -1,0 +1,27 @@
+name: Documentation issue
+description: Report missing, unclear, or inaccurate documentation
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Link or path to the affected documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Issue
+      description: What is missing, confusing, outdated, or inaccurate?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

@@ -1,0 +1,26 @@
+[project]
+name = "resumeshield-backend"
+version = "0.1.0"
+description = "ResumeShield AI backend foundation"
+readme = "../README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "agentfield>=0.1.94",
+    "fastapi>=0.116.0",
+    "huggingface-hub>=1.21.0",
+    "pydantic>=2.11.0",
+    "pydantic-settings>=2.10.0",
+    "sentencepiece>=0.2.1",
+    "torch>=2.12.1",
+    "transformers>=5.12.1",
+    "uvicorn[standard]>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
